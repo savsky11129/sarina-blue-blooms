@@ -1,0 +1,5 @@
+{
+  "name": "sarina-blue-blooms",
+  "owner": { "name": "sarina-blue-blooms" },
+  "plugins": [{ "name": "sarina-blue-blooms", "source": "./" }]
+}
