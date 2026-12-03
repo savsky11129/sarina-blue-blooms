@@ -1,0 +1,6 @@
+{
+  "name": "sarina-blue-blooms",
+  "version": "0.1.0",
+  "description": "A sky-blue floral backdrop: blue flowers drift slowly on and off screen, and more bloom as the chat's context fills, around still cream daisies and white petals.",
+  "types": "./types/index.d.ts"
+}
